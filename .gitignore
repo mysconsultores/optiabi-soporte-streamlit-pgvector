@@ -1,0 +1,13 @@
+# venv / caches
+.venv/
+__pycache__/
+*.pyc
+
+# secretos y variables
+.streamlit/secrets.toml
+.env
+.env.*
+
+# sistema
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4 @@
+title,content,tags
+Instalar impresora fiscal,Pasos: 1) Conectar por USB. 2) Instalar driver oficial. 3) En OptiABI -> Configuracion -> Impresoras -> Agregar. 4) Probar impresion.,impresoras;configuracion
+Error de licencia vencida,"Si la licencia expiro: 1) Verificar correo de compra. 2) Renovar en el portal. 3) Reabrir OptiABI. 4) Si persiste, enviar ticket con captura de pantalla.",licencia;errores
+Lentitud en punto de venta,Checklist: 1) Conexion a Internet. 2) Version OptiABI >= 1.5.3. 3) Desactivar antivirus temporalmente para test. 4) Revisar logs del dia.,rendimiento;ventas
